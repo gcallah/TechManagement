@@ -3,3 +3,4 @@
 .superset/config.local.json
 .superset/*.pid
 .superset/attachments/
+agents.md
